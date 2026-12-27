@@ -8,7 +8,7 @@ GCC-compiled C ("Hello from my own CPU! fib(10)=55" over UART). Hardened
 clean at 4x2 tiles. ASIC port of the FPGA core from
 [JoonatanAlanampa/CPU](https://github.com/JoonatanAlanampa/CPU).
 
-- **[Interactive die viewer (2D/3D)](https://joonatanalanampa.github.io/RISC-V_CPU/)** — pan around the actual GDS layout
+- **[Interactive die viewer (2D/3D)](https://joaln27.github.io/RISC-V_CPU/)** — pan around the actual GDS layout
 - [Datasheet](docs/info.md) — architecture, memory map, bring-up
 - [PLAN.md](PLAN.md) — the port's design decisions and hardening history
 
